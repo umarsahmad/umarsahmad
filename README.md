@@ -1,78 +1,51 @@
 # 🖤 Hey, I'm Umar
 
-### *I build agents that don’t just think — they act.*
+### *I build systems that see, think, and move — not just react.*
 
-Most of my work is real, battle-tested code: AI agents, multi-agent systems, RAG flows, tool-calling setups, memory architectures, and local + cloud LLM apps that actually ship.
-I break problems apart, automate the boring stuff, and craft systems that scale without crying.
-
-I also run open-source spaces where I drop clean templates, starter kits, and agent demos so devs can skip the noise and get straight to building.
+Most of my work lives where math meets engineering: AI agents, RAG pipelines, computer vision systems, robotics logic, dashboards that decode reality, and backend apps that fire without friction.
+I love tearing complex problems apart, automating the tedious bits, and shipping architectures that don’t crumble when you push them.
 
 ---
 
 ## ⚡ What I Work On
 
-* **AI Agents:** single-agent, multi-agent, MCP-based, browser agents, voice agents, local agents
-* **Clone → Install → Run examples:** no fluff, just working setups
-* **Agent Dev workflows:** tools, planning, logging, evaluation, orchestration
-* **RAG Systems:** simple chains → agentic RAG → hybrid search → local RAG
-* **Chat-with-anything apps:** PDFs, emails, GitHub repos, videos, research papers
-* **Fine-tuning:** Gemma, Llama & other OSS models
-* **Code-first crash courses:** ADK, Agent Builder, OpenAI SDK, everything that matters
+* **AI Agents:** single-agent, multi-agent, MCP workflows, browser + local agents
+* **RAG Systems:** hybrid search, agentic retrieval, memory-augmented pipelines
+* **Computer Vision:** detection, recognition, segmentation, and real-time inference
+* **Robotics:** perception + control logic, simulation, motion workflows
+* **Dashboards & Data Apps:** Python dashboards, analytics pipelines, SQL data modeling
+* **Backend Dev:** FastAPI, Django, Flask — production APIs + model deployment
+* **Model Work:** fine-tuning Gemma, Llama & custom OSS architectures
 
 ---
 
 ## 🌑 About Me
 
-* AI Builder crafting practical LLM apps, agent systems, and production-grade pipelines
-* Open-source contributor creating clean templates, useful examples, and debugging guides
-* Always exploring what’s next in agentic systems, RAG architectures, and local-first AI
-* Building something cool in this space? I’m always down to chat.
-
----
+* Data Scientist & AI/ML Engineer crafting systems that blend intelligence with execution
+* Builder of agentic workflows, CV pipelines, and RAG-driven applications
+* Comfortable across the stack — from modeling & data engineering → to backend & deployment
+* Open-source contributor sharing templates, examples, and build patterns that cut through the noise
+* Always exploring robotics, local-first AI, and real-world reasoning agents
+* If you’re building something wild with AI or automation — I’m always down to jam
 
 ---
 
 # 🕶️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,nodejs,react,next,git,linux,bash,tensorflow,pytorch,fastapi,docker,redis,mongodb,postgres" />
+  <img src="https://skillicons.dev/icons?i=python,js,react,git,linux,bash,tensorflow,pytorch,fastapi,docker,mongodb,postgres" />
 </p>
 
 ---
 
 # 🧩 Featured Projects
+https://umarsahmad.github.io/
 
-> *(Replace these with your own links — just showing the structure.)*
+### 🔹 **Local RAG Chatbot**
 
-### 🔹 **Agentic AI Starter Kit**
+### 🔹 **Atlas of All Models**
 
-A full production-ready template for building single + multi-agent workflows.
-`Clone → Install → Run` — brings agents to life instantly.
-
-### 🔹 **Local RAG Engine**
-
-Hybrid search + embeddings + memory + citations. Clean, modular, fast.
-
-### 🔹 **Chat-with-Anything**
-
-Interact with PDFs, Gmail, GitHub repos, videos & research papers using one agentic backend.
-
----
-
-# 🛰️ GitHub Analytics (Dark Mode)
-
-### 👾 Stats
-
-<p align="left">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
-
-### 🧠 Top Languages
-
-<p align="left">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+### 🔹 **AI Smart Guard**
 
 ---
 
